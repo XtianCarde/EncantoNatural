@@ -1,0 +1,28 @@
+plugins {
+    id 'java'
+    id 'war'
+    id 'org.gretty' version '4.1.3'
+}
+
+group = 'com.encantonatural'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    providedCompile 'jakarta.platform:jakarta.jakartaee-api:10.0.0'
+    testImplementation platform('org.junit:junit-bom:5.10.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+gretty {
+    servletContainer = 'tomcat10'
+    contextPath = '/EncantoNatural'
+}
+
+test {
+    useJUnitPlatform()
+}

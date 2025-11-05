@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es"> <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registro - Encanto Natural</title> <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white font-sans min-h-screen flex flex-col">
+
+<header class="flex justify-between items-center p-4 border-b">
+    <div class="flex items-center gap-2">
+        <img src="imgs/logo-hoja.png" alt="Encanto Natural Leaf Logo" class="h-10 w-10 object-contain" />
+        <span class="text-green-900 font-bold text-xl">Encanto Natural</span>
+    </div>
+    <nav class="space-x-4 text-sm">
+        <a href="CatalogEN.html" class="text-gray-700 hover:underline">Home</a>
+        <a href="LoginEN.html" class="text-gray-700 hover:underline">Log In</a>
+    </nav>
+</header>
+
+<main class="max-w-md mx-auto mt-10 p-6 shadow-md rounded-lg flex-grow">
+    <h1 class="text-2xl font-bold text-green-900 mb-6">Crear Cuenta (Sign Up)</h1>
+
+    <form action="UsuarioController" method="POST">
+        <div class="grid gap-4">
+
+            <input type_="" placeholder="Nombre Completo" class="p-2 border rounded w-full"
+                   name="name" required />
+
+            <input type="text" placeholder="Nombre de Usuario" class="p-2 border rounded w-full"
+                   name="username" required />
+
+            <input type="email" placeholder="Email" class="p-2 border rounded w-full"
+                   name="email" required />
+
+            <input type="password" placeholder="Contraseña" class="p-2 border rounded w-full"
+                   name="password" required />
+
+            <input type="tel" placeholder="Número de Teléfono" class="p-2 border rounded w-full"
+                   name="phone" />
+
+            <input type="text" placeholder="Dirección" class="p-2 border rounded w-full"
+                   name="address" />
+
+            <button type="submit" class="bg-green-800 text-white py-2 rounded hover:bg-green-900">Crear Cuenta</button>
+        </div>
+    </form>
+</main>
+
+<footer class="bg-green-900 text-white text-sm mt-12 p-6">
+    <div class="text-center mt-6">© 2025 Encanto Natural. All rights reserved.</div>
+</footer>
+</body>
+</html>
