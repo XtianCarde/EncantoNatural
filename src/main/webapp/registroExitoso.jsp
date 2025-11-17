@@ -65,7 +65,7 @@
             <strong><%= usuario.getEmail() %></strong>)
         </p>
 
-        <a href="/EncantoNatural/" class="w-full bg-green-800 text-white py-2 rounded hover:bg-green-900">
+        <a href="/EncantoNatural/LoginEN.html" class="w-full bg-green-800 text-white py-2 rounded hover:bg-green-900">
             Ir a Iniciar Sesión (Log In)
         </a>
     </main>
